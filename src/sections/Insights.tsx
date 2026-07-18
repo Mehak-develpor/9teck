@@ -19,7 +19,7 @@ const Insights: React.FC = () => {
 
         <div className="grid md:grid-cols-3 gap-8">
           {insights.map((article, i) => {
-            const { ref, isVisible } = useScrollReveal<HTMLDivElement>(0.1);
+            const { ref, isVisible } = useScrollReveal<HTMLAnchorElement>(0.1);
             return (
               <a
                 key={article.title}
